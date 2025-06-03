@@ -1,0 +1,1 @@
+En esta etapa se desarrollan las clases de servicio que contienen la lógica del negocio. Los Services actúan como intermediarios entre los controladores y las entidades o repositorios, gestionando operaciones como validaciones, cálculos, procesos internos.
