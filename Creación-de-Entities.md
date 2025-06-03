@@ -1,0 +1,1 @@
+En esta fase se diseñan e implementan las entidades del sistema, que representan las tablas o estructuras de datos clave del modelo de dominio Son esenciales para la comunicación con la base de datos y sirven como base para construir la lógica del negocio, los controladores y los repositorios.
